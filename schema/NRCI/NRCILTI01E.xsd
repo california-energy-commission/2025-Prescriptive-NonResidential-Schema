@@ -1099,7 +1099,7 @@ Else If Lum01_ScopeIncludesFixture == false
 result = NotInScope
  
 Else If for all rows 
-Lum05cc_NotApplicableMessage IsPresent Or Lum05_LuminaireUse == Lum05cc_LuminaireUse
+Lum05cc_NotApplicableMessage IsPresent Or Lum05_LuminaireUse == Lum05cc_LuminaireUse or Lum05cc_LuminaireUse == SeePlans
 And
 Lum06cc_NotApplicableMessage IsPresent Or Lum06_TrackLightingLength == Lum06cc_TrackLightingLength
 And 
@@ -1111,9 +1111,9 @@ Lum09cc_NotApplicableMessage IsPresent Or Lum09cc_TrackOvercurrentPanelsTotalPow
 And 
 Lum10cc_NotApplicableMessage IsPresent Or Lum10cc_TrackLightingPowerSourceRatedWattage == Lum10_TrackLightingPowerSourceRatedWattage
 And
-Lum11cc_LuminairePower IsPresent  And Lum11cc_LuminairePower == Lum11_LuminairePower
+Lum11cc_LuminairePower IsPresent  And Lum11cc_LuminairePower == Lum11_LuminairePower or Lum11cc_LuminairePower == SeePlans
 And
-Lum12cc_LuminaireCountByType IsPresent And Lum12cc_LuminaireCountByType == Lum12_LuminaireCountByType
+Lum12cc_LuminaireCountByType IsPresent And Lum12cc_LuminaireCountByType == Lum12_LuminaireCountByType or Lum12cc_LuminaireCountByType == SeePlans
 result = ExactMatch
  
 Else If Lum05_LuminaireUse == Lum05cc_LuminaireUse

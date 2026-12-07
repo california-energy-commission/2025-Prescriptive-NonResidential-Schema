@@ -18390,15 +18390,11 @@ Else If Kvertperf05_FenestrationProductType == GlazedDoor
       End If
    Else If Kvertperf06_FenestrationModification == ReplaceGT150ft2
       If Kvertperf07_ComplianceMethodSHGC_VT == Table170_2A
-         If A03_ClimateZoneNumber == 1
-            result = 0.35
-         Else if A03_ClimateZoneNumber = InRange(2,16)
+         If A03_ClimateZoneNumber == 2, 4, or InRange (6,15)
             result = 0.23
          End If
       Else If Kvertperf07_ComplianceMethodSHGC_VT == Table180_2B
-         If A03_ClimateZoneNumber == 1
-            result = 0.35
-         Else if A03_ClimateZoneNumber = InRange(2,16)
+         If A03_ClimateZoneNumber == 2, 4, or InRange (6,15)
             result = 0.26
          End If
       Else If Kvertperf07_ComplianceMethodSHGC_VT == Table141_0A
@@ -18464,35 +18460,20 @@ Else If Kvertperf07_ComplianceMethodSHGC_VT == Table170_2A
    End If
 Else If Kvertperf07_ComplianceMethodSHGC_VT == Table180_2B
    If Kvertperf05_FenestrationProductType == StoreFront Or CurtainWall
-      If A03_ClimateZoneNumber == 1
-         result = 0.35
-      Else If A03_ClimateZoneNumber == InRange (2,15) 
+      If A03_ClimateZoneNumber == 2, 4, or InRange (6,15) 
          result = 0.26; 
-      Else If A03_ClimateZoneNumber == 16
-         result = 0.25 
-      End If
    Else If Kvertperf05_FenestrationProductType == FixedWindow Or OperableWindow 
-      If A03_ClimateZoneNumber == 1
-         result = 0.35
-      Else If A03_ClimateZoneNumber == InRange (2,16) 
+      If A03_ClimateZoneNumber == 2, 4, or InRange (6,15)
          result = 0.23; 
       End If
    Else If Kvertperf05_FenestrationProductType == OperableWindowMF
-      If A03_ClimateZoneNumber == 1
-         result = 0.35
-      Else If A03_ClimateZoneNumber == InRange(2,5) Or InRange(8,16)
+      If A03_ClimateZoneNumber == 2, 4, or InRange (6,15)
          result = 0.24
-      Else If A03_ClimateZoneNumber == 6 Or 7
-         result = 0.31
       End If
    Else If Kvertperf05_FenestrationProductType == FixedWindowMF
-      If A03_ClimateZoneNumber == 1
-         result = 0.35
-      Else If A03_ClimateZoneNumber == InRange(2,5) Or InRange(10,16)
+      If A03_ClimateZoneNumber == 2, 4, or InRange (6,15)
          result = 0.25
-      Else If A03_ClimateZoneNumber == 6 Or 7
-         result = 0.31
-      Else If A03_ClimateZoneNumber == 8 Or 9
+      Else If A03_ClimateZoneNumber == 8, 9, or InRange (10,16)
          result = 0.26
       End If
    End If

@@ -3694,6 +3694,8 @@
       <xsd:annotation>
          <xsd:appinfo source="displayterm">
             <dtyp:displayterm value="Exhaust">Exhaust</dtyp:displayterm>
+            <dtyp:displayterm value="Other">Other</dtyp:displayterm>
+            <dtyp:displayterm value="OtherFanFunction">Other Fan Function</dtyp:displayterm>
             <dtyp:displayterm value="Relief">Relief</dtyp:displayterm>
             <dtyp:displayterm value="Return">Return</dtyp:displayterm>
             <dtyp:displayterm value="Supply">Supply</dtyp:displayterm>
@@ -3704,6 +3706,8 @@
       </xsd:annotation>
       <xsd:restriction base="dtyp:EnumerationConstant">
          <xsd:enumeration value="Exhaust"/>
+         <xsd:enumeration value="Other"/>
+         <xsd:enumeration value="OtherFanFunction"/>
          <xsd:enumeration value="Relief"/>
          <xsd:enumeration value="Return"/>
          <xsd:enumeration value="Supply"/>
@@ -4320,9 +4324,10 @@
          <xsd:appinfo source="displayterm">
             <dtyp:displayterm value="Provided">Provided</dtyp:displayterm>
             <dtyp:displayterm value="NANoHeatPump">NA: No Heat Pump</dtyp:displayterm>
-            <dtyp:displayterm value="NANotServingDwellingUnit">NA Heat Pump not serving dwelling units</dtyp:displayterm>
+            <dtyp:displayterm value="NANotServingDwellingUnit">NA: Heat Pump not serving dwelling units</dtyp:displayterm>
             <dtyp:displayterm value="NAClimateZone">NA: CZ 1, 6-10, 15 or 16</dtyp:displayterm>
             <dtyp:displayterm value="NAAlteredEquipment">NA: Altered Equipment</dtyp:displayterm>
+            <dtyp:displayterm value="NANoDefrostDelayTimer">NA: No defrost delay timer on Heat Pump per 160.3(b)7</dtyp:displayterm>
          </xsd:appinfo>
       </xsd:annotation>
       <xsd:restriction base="dtyp:EnumerationConstant">
@@ -4331,6 +4336,7 @@
          <xsd:enumeration value="NANotServingDwellingUnit"/>
          <xsd:enumeration value="NAClimateZone"/>
          <xsd:enumeration value="NAAlteredEquipment"/>
+         <xsd:enumeration value="NANoDefrostDelayTimer"/>
       </xsd:restriction>
    </xsd:simpleType>
    <xsd:simpleType name="HeatingCapacity">

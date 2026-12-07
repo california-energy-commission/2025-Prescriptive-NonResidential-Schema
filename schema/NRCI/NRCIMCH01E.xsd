@@ -7802,6 +7802,7 @@ result = Dwell04cc_NotApplicableMessage</xsd:documentation>
                                                             </xsd:simpleType>
                                                          </xsd:element>
                                                       </xsd:choice>
+                                                      <xsd:choice maxOccurs="1">
                                                       <xsd:element name="Dwell05cc_EnergyHeatRecoveryVent">
                                                          <xsd:annotation>
                                                             <xsd:documentation source="FieldText">ERV/HRV</xsd:documentation>
@@ -7818,16 +7819,51 @@ Else result = SeePlans</xsd:documentation>
                                                               <xsd:union memberTypes="comp:EnergyHeatRecoveryVent comp:SeePlansMessage"/>
                                                           </xsd:simpleType>
                                                       </xsd:element>
+                                                      <xsd:element name="Dwell05cc_NotApplicableMessage" >
+                                                         <xsd:annotation>
+                                                            <xsd:documentation source="FieldText">ERV/HRV</xsd:documentation>
+                                                            <xsd:documentation source="CalculationsAndRules">If CC-MCH parent
+If Hdwell09_NotApplicableMessage IsPresent
+result = Hdwell09_NotApplicableMessage
+End If</xsd:documentation>
+                                                            <xsd:appinfo source="CIsrc">
+                                                               <dtyp:srcSchema form="CCMCH01E"  usage="copy">Hdwell09_NotApplicableMessage</dtyp:srcSchema>
+                                                            </xsd:appinfo>
+                                                         </xsd:annotation>
+                                                         <xsd:simpleType>
+                                                            <xsd:restriction base="comp:NotApplicableMessage">
+                                                               <xsd:enumeration value="BlankGrayedOut"/>
+                                                            </xsd:restriction>
+                                                         </xsd:simpleType>
+                                                      </xsd:element>
+                                                      </xsd:choice>
+                                                      <xsd:choice maxOccurs="1">
                                                       <xsd:element name="Dwell05_EnergyHeatRecoveryVent" type="comp:EnergyHeatRecoveryVent" >
                                                          <xsd:annotation>
                                                             <xsd:documentation source="FieldText">ERV/HRV</xsd:documentation>
                                                             <xsd:documentation source="CalculationsAndRules">If Dwell01_InstalledSameAsCC == true
+If Dwell05cc_EnergyHeatRecoveryVent IsPresent
 result = Dwell05cc_EnergyHeatRecoveryVent
-Else If Dwell01_End IfInstalledSameAsCC == false
+End If
+Else If Dwell01_InstalledSameAsCC == false
 user input
 End If</xsd:documentation>
                                                          </xsd:annotation>
                                                       </xsd:element>
+                                                      <xsd:element name="Dwell05_NotApplicableMessage" >
+                                                         <xsd:annotation>
+                                                            <xsd:documentation source="FieldText">ERV/HRV</xsd:documentation>
+                                                            <xsd:documentation source="CalculationsAndRules">If Dwell05cc_NotApplicableMessage IsPresent
+result = Dwell05cc_NotApplicableMessage
+End If</xsd:documentation>
+                                                         </xsd:annotation>
+                                                      </xsd:element>
+                                                         <xsd:simpleType>
+                                                            <xsd:restriction base="comp:NotApplicableMessage">
+                                                               <xsd:enumeration value="BlankGrayedOut"/>
+                                                            </xsd:restriction>
+                                                         </xsd:simpleType>
+                                                      </xsd:choice>
                                                       <xsd:choice maxOccurs="1">
                                                          <xsd:element name="Dwell06cc_SensibleRecoveryEfficiency">
                                                             <xsd:annotation>

@@ -14390,7 +14390,7 @@ End If</xsd:documentation>
                         <xsd:documentation source="AdditionalRequirements">NRCA-MCH-09-A Supply Water Temperature Reset Controls</xsd:documentation>
                         <xsd:documentation source="CalculationsAndRules">Calculated field:Boolean values with default result = false;  
  
-If Fc09_TempControlReset Or Fd10_TempControlReset  == HasTempReset 
+If Fc09_TempResetControl Or Fd10_TempResetControl  == HasTempReset 
 result = true display term selected Yes radio button
 End If</xsd:documentation>
                      </xsd:annotation>
@@ -14399,9 +14399,9 @@ End If</xsd:documentation>
                      <xsd:annotation>
                         <xsd:documentation source="FieldText">Systems/Spaces To Be Field Verified</xsd:documentation>
                         <xsd:documentation source="CalculationsAndRules">If Nrca08_RequireNRCAMch09A == true; this field is loaded with systems/spaces that satisfy these conditions:
-If Fc09_TempControlReset == HasTempReset 
+If Fc09_TempResetControl == HasTempReset 
 load value in Fc01_BoilerName
-And If Fd10_TempControlReset  == HasTempReset 
+And If Fd10_TempResetControl  == HasTempReset 
 load value in Fd01_ChillerName
 End If</xsd:documentation>
                      </xsd:annotation>
