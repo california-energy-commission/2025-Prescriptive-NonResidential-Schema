@@ -1582,7 +1582,8 @@
             <dtyp:displayterm>Building Commissioning Occupancy Type</dtyp:displayterm>
          </xsd:appinfo>
          <xsd:appinfo source="displayterm">
-            <dtyp:displayterm value="AllOthers">All other occupancy types</dtyp:displayterm>
+            <dtyp:displayterm value="AllOthers">All Other Residential Occupancy Types</dtyp:displayterm>
+            <dtyp:displayterm value="AllOthersNR">All Other Nonresidential Occupancy Types</dtyp:displayterm>
             <dtyp:displayterm value="Healthcare">Healthcare Facility</dtyp:displayterm>
             <dtyp:displayterm value="HotelMotel">Hotel/Motel</dtyp:displayterm>
             <dtyp:displayterm value="MixedUse">Mixed Use</dtyp:displayterm>
@@ -1592,6 +1593,7 @@
       </xsd:annotation>
       <xsd:restriction base="dtyp:EnumerationConstant">
          <xsd:enumeration value="AllOthers"/>
+         <xsd:enumeration value="AllOthersNR"/>
          <xsd:enumeration value="Healthcare"/>
          <xsd:enumeration value="HotelMotel"/>
          <xsd:enumeration value="MixedUse"/>

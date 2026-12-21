@@ -6870,7 +6870,10 @@ Else If
 (
 Fan05_FanPower  IsPresent And Fan05_FanPower GT Fan05cc_FanPower  
 Or  
-Fan05_FanPowerPerFlow  IsPresent And Fan05_FanPowerPerFlow  LT  Fan05cc_FanPowerPerFlow  
+Fan05_FanPowerPerFlow  IsPresent And Fan05_FanPowerPerFlow  GT  Fan05cc_FanPowerPerFlow  
+Or
+Fan05_MotorBHP  IsPresent And Fan05_MotorBHP GT Fan05cc_MotorBHP  
+)
 result = MayNotComply
  
 Else If 
@@ -6891,15 +6894,22 @@ And
 Fan05_FanPower  IsPresent And Fan05_FanPower == Fan05cc_FanPower  
 Or  
 Fan05_FanPowerPerFlow  IsPresent And Fan05_FanPowerPerFlow  == Fan05cc_FanPowerPerFlow  
- 
+Or
+Fan05_MotorBHP  IsPresent And Fan05_MotorBHP == Fan05cc_MotorBHP  
+) 
+
 result = ExactMatch
  
 Else If 
 (
-Fan05_FanPower  IsPresent And Fan05_FanPower GTE Fan05cc_FanPower  
+Fan05_FanPower  IsPresent And Fan05_FanPower LTE Fan05cc_FanPower  
 Or  
-Fan05_FanPowerPerFlow  IsPresent And Fan05_FanPowerPerFlow  GTE  Fan05cc_FanPowerPerFlow)
+Fan05_FanPowerPerFlow  IsPresent And Fan05_FanPowerPerFlow  LTE  Fan05cc_FanPowerPerFlow
+Or
+Fan05_MotorBHP  IsPresent And Fan05_MotorBHP LTE Fan05cc_MotorBHP  
+)
 result = EqualBetter
+
 End If
 End If
  
